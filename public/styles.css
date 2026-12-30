@@ -141,3 +141,7 @@ body{background:var(--paper);color:var(--ink)}
  .reveal{opacity:1;transform:none;transition:none}
  .project-card,.credential-card,.portrait-frame{transition:none}
 }
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.nav a[aria-current="location"]{color:#087f79}
+@media(hover:none){.project-card:hover,.credential-card:hover{transform:none}}
