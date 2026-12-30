@@ -1,13 +1,13 @@
-# TheC Workflow
+# Thec Workflow
 
 **Project area:** Internal business operations and workflow management  
-**Organisation:** TheC Writers & Publishers  
+**Organisation:** Thec Writers & Publishers  
 **My contribution:** Workflow analysis, technical implementation and product support  
 **Status:** Internal business system
 
 ## Overview
 
-TheC Workflow is an internal digital system designed to improve visibility and coordination across operational activities, including lead handling, client jobs, project progress, production and team administration.
+Thec Workflow is an internal digital system designed to improve visibility and coordination across operational activities, including lead handling, client jobs, project progress, production and team administration.
 
 ## The operational challenge
 
