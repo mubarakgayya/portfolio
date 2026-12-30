@@ -1,30 +1,28 @@
-# Meta Campaign Performance Snapshot
+# Campaign Performance & Lead Generation
 
-**Project area:** Paid social advertising and lead generation  
-**Platform:** Meta Ads Manager  
-**Objective:** Generate conversations and enquiries for publishing services  
-**Evidence:** Campaign screenshots supplied for this portfolio
+**Project area:** Paid social advertising, audience growth and direct-message lead generation  
+**Platforms:** Meta platforms  
+**Objective:** Build awareness, reach relevant audiences and generate conversations and enquiries.
 
-## Campaign snapshot
+## Selected campaign results
 
-One campaign screenshot shows the following results for the selected reporting view:
+The following figures summarise results from previous campaigns and should be read as reported campaign performance across the relevant periods, not as one single campaign.
 
-| Metric | Recorded result |
+| Metric | Reported result |
 |---|---:|
-| Messaging conversations started | 1,062 |
-| Cost per messaging conversation | ₦180.74 |
-| Amount spent | ₦191,946.26 |
-| Reach | 104,399 |
-| Impressions | 232,724 |
+| Cost per conversation | ₦70 |
+| People reached | 800,000+ |
+| Impressions | 920,000+ |
+| People reached through direct messages | 180,000+ |
 
-## My work
+## Scope of work
 
-My broader marketing responsibilities include campaign planning and management, audience targeting, lead generation, creative coordination and performance review. The screenshots are included as evidence of campaign activity and platform reporting.
+My campaign work has included campaign planning, audience targeting, paid-media management, lead generation, creative coordination, direct-message engagement and performance review. I use campaign data to assess audience response, cost efficiency and alignment with business objectives.
 
-## How to interpret these figures
+## Interpreting the figures
 
-These numbers describe one campaign reporting snapshot. They should not be treated as total business performance, total revenue, closed deals or a guaranteed result for future campaigns. Other lead-generation campaigns shown in the supplied screenshots are separate campaigns and are not added to the figures above.
+These are selected results from previous campaigns. Reach, impressions and direct-message reach are different measurements and should not be added together. Cost per conversation is a unit-cost metric; it is not a measure of total campaign spend or revenue.
 
 ## What this demonstrates
 
-The example shows the use of paid social campaigns to generate measurable conversations and the importance of tracking both volume and unit cost when reviewing campaign performance.
+The results illustrate experience managing campaigns at scale, monitoring cost efficiency and using paid social and direct-message activity to support audience engagement and lead generation.
