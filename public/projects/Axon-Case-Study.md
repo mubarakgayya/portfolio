@@ -1,50 +1,37 @@
-Portfolio Case Study #1
-Axon by Thec
+# Axon by TheC
 
-Role: Head of Technology & Product Development
-Status: Live
+**Project area:** Publishing technology and author services  
+**Organisation:** TheC Writers & Publishers  
+**My contribution:** Technology support, product implementation and digital operations  
+**Status:** Ongoing product initiative
 
-Overview
+## Overview
 
-Axon is an AI-powered publishing and author-support platform developed to help African authors and aspiring authors overcome the challenges of traditional and self-publishing. The platform provides tools and resources that support users throughout the publishing journey, with particular emphasis on marketing, distribution, and long-term royalty generation.
+Axon is a publishing-focused digital platform initiative by TheC, intended to make publishing support and related services easier for authors and aspiring authors to access. Its broader direction connects publishing support with marketing, distribution and technology-enabled workflows.
 
-The Problem
+## The business need
 
-Many authors face significant barriers after completing their manuscripts. Common challenges include:
+Authors often need more than manuscript production. They also need a clear route to publishing services, discoverability, marketing support and distribution. Axon is intended to bring parts of that journey into a more connected digital experience.
 
-Limited access to publishing support
-Difficulty marketing books effectively
-Poor distribution channels
-Limited visibility to readers
-Inconsistent royalty earnings
+## My contribution
 
-These challenges often prevent talented authors from achieving commercial success and sustainable income from their work.
+I have contributed to the technical and operational work behind the platform, including:
 
-The Solution
+- Supporting website and e-commerce configuration.
+- Setting up and coordinating platform components and the subdomain.
+- Working on WooCommerce and MailerLite configuration.
+- Connecting lead capture and follow-up processes with CRM workflows in Zoho Bigin.
+- Supporting product planning, workflow definition and digital marketing coordination.
+- Identifying practical ways AI-enabled support could fit into the longer-term product direction.
 
-Axon was designed as a technology-driven platform that helps authors move from manuscript development to publication, marketing, and distribution.
+## Systems and tools
 
-The platform combines publishing support, marketing systems, workflow automation, and AI-powered assistance to simplify the publishing process and improve opportunities for authors to earn from their intellectual property.
+WordPress · WooCommerce · Zoho Bigin · MailerLite · Meta lead generation · AI-assisted tools
 
-My Role
+## What the work demonstrates
 
-As Head of Technology & Product Development, I:
+This project brings together product thinking, website operations, CRM configuration, marketing systems and cross-functional coordination. It demonstrates how I approach a digital product as an operating system for a business—not only as a website.
 
-Participated in product planning and strategy
-Led technology implementation
-Developed and managed platform components
-Designed workflow processes
-Integrated AI-powered features
-Supported marketing and growth strategy
-Contributed to user experience and product development decisions
-Technologies Used
-WordPress
-GitHub
-Vercel
-AI-powered tools
-CRM workflows
-Meta marketing systems
-Digital automation tools
-Impact
+## Evidence and outcomes
 
-Axon aims to provide African authors with a more accessible and technology-enabled publishing ecosystem, helping them improve visibility, distribution, and revenue opportunities while reducing many of the traditional barriers associated with publishing.
+The portfolio includes a visual preview of the Axon website. I am not presenting unverified user, revenue or platform-performance figures as product outcomes. The project remains an evolving initiative, and this case study will be expanded as further milestones are confirmed.
