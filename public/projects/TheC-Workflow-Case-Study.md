@@ -1,68 +1,43 @@
-Portfolio Case Study #2
-Thec Workflow
+# TheC Workflow
 
-Role: Full-Stack Developer
-Status: Live
+**Project area:** Internal business operations and workflow management  
+**Organisation:** TheC Writers & Publishers  
+**My contribution:** Workflow analysis, technical implementation and product support  
+**Status:** Internal business system
 
-Overview
+## Overview
 
-TheC Workflow is an internal business operations and workflow management system developed to improve coordination across sales, project management, production, and management teams within TheC Writers & Publishers.
+TheC Workflow is an internal digital system designed to improve visibility and coordination across operational activities, including lead handling, client jobs, project progress, production and team administration.
 
-The system was created to streamline business operations, improve visibility across departments, and reduce the inefficiencies associated with manual tracking processes.
+## The operational challenge
 
-The Problem
+When important information is spread across manual records and separate conversations, teams can struggle to maintain a shared view of:
 
-Before the system was introduced, key operational activities were managed manually.
+- Leads and their movement through the sales pipeline.
+- Client orders and job status.
+- Project and production progress.
+- Responsibilities and hand-offs between teams.
+- Staff access and operational oversight.
 
-Challenges included:
+## My contribution
 
-Difficulty tracking leads across the sales pipeline
-Delays in monitoring project progress
-Limited visibility into production activities
-Inefficient communication between departments
-Challenges in tracking client orders and job status
+I worked on translating business processes into a structured digital workflow and supporting the system's implementation. My contribution includes:
 
-These issues increased administrative workload and reduced operational efficiency.
+- Understanding operational requirements with the team.
+- Mapping workflows and information needs.
+- Supporting the design and implementation of system functionality.
+- Structuring areas for lead, client, job and project tracking.
+- Supporting staff-management and access-control workflows.
+- Testing, troubleshooting and refining the system around day-to-day use.
 
-The Solution
+## Capabilities represented
 
-TheC Workflow was designed as a centralized platform that allows teams to manage and monitor operational activities from a single system.
+Lead and client tracking · Job-order visibility · Project tracking · Production monitoring · Staff management · Role-based access · Team coordination
 
-The platform provides structured workflows for lead tracking, project management, production monitoring, and client management.
+## What the work demonstrates
 
-This improves accountability, visibility, and collaboration across departments.
+The project shows my ability to connect business analysis with practical technology implementation. The objective is not simply to digitise forms; it is to make work status, ownership and next steps easier for a team to understand.
 
-My Role
+## Evidence and limitations
 
-As the Full-Stack Developer, I:
-
-Participated in business process analysis
-Helped define workflow requirements
-Designed system architecture
-Developed platform functionality
-Implemented workflow logic
-Supported testing and deployment
-Worked closely with stakeholders to align the system with business needs
-Core Features
-Lead Management
-Job Order Tracking
-Project Tracking
-Production Monitoring
-Client Management
-Workflow Visibility
-Team Coordination
-Business Impact
-
-The system provides a structured framework for managing operational activities and helps improve efficiency by reducing reliance on manual tracking methods.
-
-By centralising information and workflow processes, the platform supports better decision-making, improved team coordination, and more consistent project execution.
-
-Technologies & Skills Demonstrated
-Full-Stack Development
-Workflow Design
-CRM Concepts
-Process Automation
-Business Analysis
-Product Design
-Operations Management
-Digital Transformation
+The dashboard image originally supplied contains identifiable staff names and internal account information. It should not be published in its current form. The portfolio uses a neutral illustrative preview instead. No quantified time savings or productivity claims are made because a verified before-and-after measurement has not been supplied.
