@@ -1,13 +1,13 @@
-# TheC Writers & Publishers Website
+# Thec Writers & Publishers Website
 
 **Project area:** Website development and digital presence  
-**Organisation:** TheC Writers & Publishers  
+**Organisation:** Thec Writers & Publishers  
 **My contribution:** Website and digital marketing support  
 **Status:** Public-facing business website
 
 ## Overview
 
-TheC Writers & Publishers uses its website to introduce its publishing services, explain the support available to authors and provide a route for prospective clients to make enquiries.
+Thec Writers & Publishers uses its website to introduce its publishing services, explain the support available to authors and provide a route for prospective clients to make enquiries.
 
 ## My contribution
 
